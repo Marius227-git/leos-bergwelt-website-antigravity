@@ -33,7 +33,7 @@ export default function Home() {
           className="absolute inset-0 z-0 scale-105 origin-top"
         >
           <Image 
-            src="/images/hero/Oberstdorf_Allgäu_Oberallgäu_Ortsteile_Sommer_Wandern.webp" 
+            src="/images/hero/oberstdorf_sommer_wandern.webp" 
             alt="Oberstdorf Sommer Wandern" 
             fill 
             className="object-cover"
